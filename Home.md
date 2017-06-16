@@ -5,5 +5,6 @@ Translations for MCEdit 2 are made using [Weblate](http://weblate.mcedit.net/). 
 - **Find the language you want to translate** and click the *Translate* button on the right hand side.
 - **To look at a longer list of texts to translate** instead of doing them one at a time, click the *Zen* button in the top-right corner.
 - Some texts (such as "NBT Data" or "Tile Entity") are technical terms and your language may not have words for them. If you are unsure, the rule of thumb is "If it is translated in Minecraft, then it should be translated in MCEdit."
+- If you just want to fool around without worrying about breaking something, try doing the "Pirate" translation.
 
 If you have any questions or concerns, feel free to [open an issue here](https://github.com/mcedit/mcedit2-lang/issues). Thanks for helping out!
